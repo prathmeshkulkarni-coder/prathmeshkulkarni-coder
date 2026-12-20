@@ -1,50 +1,47 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="PRK — Prathmesh Kulkarni. Full stack developer and open source contributor based in Pune, India." />
+</p>
+
 # Prathmesh Kulkarni
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=prathmeshkulkarni-coder&label=PROFILE+VIEWS&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/prathmeshkulkarni-coder?tab=followers">
-    <img src="https://img.shields.io/github/followers/prathmeshkulkarni-coder?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-</div>
+**Full stack developer · Pune, India**
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-</div>
+I build web applications with React, Node.js, and Python. I like following a feature all the way through: the interaction in the browser, the API behind it, and the data it depends on.
 
-Backend Engineer • Python • Django • Node.js • Express
+Alongside my own projects, I contribute fixes and workflow improvements to [OpenWISP](https://github.com/openwisp), working through maintainer feedback and regression tests.
 
-Pune, India • +91-9529331980 • prathmeshkulkarni9529@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/prathmesh-kulkarni-43b5a9355) • [GitHub](https://github.com/prathmeshkulkarni) • [Portfolio](https://prathmeshkulkarni.is-a.dev/)
-
-I build secure, scalable backend systems with a focus on APIs, authentication, system design, and clean engineering practices.
+**[Portfolio ↗](https://prathmeshkulkarni.is-a.dev/)** · [LinkedIn](https://www.linkedin.com/in/prathmesh-kulkarni-43b5a9355) · [Email](mailto:prathmeshkulkarni9529@gmail.com)
 
 ---
 
-## Core Stack
+## Selected work
 
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) Python
-- ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) Django
-- ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) Node.js
-- ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) Express.js
-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) PostgreSQL
-- ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) MongoDB
-- ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) React
-- ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) Git
-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) Docker
-- ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) Linux
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| [**ShopX**](https://github.com/prathmeshkulkarni-coder/E-commerce) | An e-commerce API with JWT cookie authentication, multi-cart sessions, and role-based admin access. | Node.js · Express · MongoDB |
+| [**AtomQuest**](https://github.com/prathmeshkulkarni-coder/atomquest-portal) | A hackathon goal portal connecting employee submissions, manager approvals, weighted goal sheets, and quarterly charts. | React · Express · PostgreSQL |
+| [**Quant**](https://github.com/prathmeshkulkarni-coder/Quant/tree/main/Project) | An exploratory market-instability dashboard with financial data ingestion and rolling LPPL model fits. | Python · SciPy · Streamlit |
+| [**slop-check**](https://github.com/prathmeshkulkarni-coder/slop-check) | A CLI and GitHub Action that reviews PR diffs with Gemini and posts review comments. [Published on npm ↗](https://www.npmjs.com/package/@prathmesh2402/slop-check) | Node.js · Gemini · GitHub Actions |
+
+## Beyond my own code
+
+A few authored pull requests that were reviewed by maintainers and **merged upstream**:
+
+- **[NetJSONGraph.js · #632](https://github.com/openwisp/netjsongraph.js/pull/632)** — Fixed unwanted map panning during measurement, retained manual dragging, and refined area completion and result popups. Updated browser regression coverage.
+- **[OpenWISP Notifications · #456](https://github.com/openwisp/openwisp-notifications/pull/456)** — Fixed missing global notification preferences for staff users and preserved them across role and organization membership changes, with lifecycle regression tests.
+- **[OpenWISP Utils · #716](https://github.com/openwisp/openwisp-utils/pull/716)** — Contributed issue-validation checks, explanatory warnings, and scheduled PR rechecks, with workflow, test, and documentation updates.
+
+[Explore my public pull requests ↗](https://github.com/search?q=is%3Apr+author%3Aprathmeshkulkarni-coder+-user%3Aprathmeshkulkarni-coder&type=pullrequests)
+
+## Across the stack
+
+| Layer | Tools I work with |
+| :--- | :--- |
+| Interface | React · JavaScript · Tailwind CSS |
+| APIs & application logic | Node.js · Express · Python · Django · REST APIs |
+| Data | PostgreSQL · MongoDB · SQL |
+| Delivery & workflow | Git · Docker · Linux · GitHub Actions · Render |
 
 ---
 
-## Currently Building
-
-- Secure backend systems
-- Clean API design
-- Authentication and authorization
-- Database-heavy application architecture
-- Production-ready engineering workflows
+**Open to full stack opportunities.** Have something in mind? [Let’s talk ↗](mailto:prathmeshkulkarni9529@gmail.com)

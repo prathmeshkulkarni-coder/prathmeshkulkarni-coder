@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title description">
+  <title id="title">PRK — Prathmesh Kulkarni, Full Stack Developer</title>
+  <desc id="description">A dark cinematic banner with ivory typography and a diagram connecting interface, application, and data layers.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0v36" fill="none" stroke="#b4bd92" stroke-opacity=".055"/></pattern>
+    <radialGradient id="light"><stop stop-color="#b5ba83" stop-opacity=".13"/><stop offset="1" stop-color="#b5ba83" stop-opacity="0"/></radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#192016"/><stop offset="1" stop-color="#0c100d"/></linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="12" fill="#090b0b"/>
+  <rect x="1" y="1" width="1278" height="418" rx="11" fill="none" stroke="#2c3327"/>
+  <rect x="610" y="15" width="650" height="380" fill="url(#grid)"/>
+  <ellipse cx="948" cy="215" rx="315" ry="205" fill="url(#light)"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="58" y="66" fill="#e9e7de" font-size="29" letter-spacing="-2">PRK<tspan fill="#d1bf94" font-size="19" dy="-6"> ↗</tspan></text>
+    <text x="150" y="60" fill="#a2a895" font-size="10" letter-spacing="2.4">PRATHMESH KULKARNI</text>
+    <text x="60" y="149" fill="#d1bf94" font-size="10" letter-spacing="2.5">DEVELOPER / OPEN SOURCE CONTRIBUTOR</text>
+    <text x="56" y="246" fill="#e9e7de" font-size="90" letter-spacing="-5">Full</text>
+    <text x="230" y="249" fill="#d1d0b9" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="103" letter-spacing="-6">stack.</text>
+    <text x="60" y="299" fill="#a1a995" font-size="17">Interfaces, APIs, and the data between them.</text>
+  </g>
+  <g fill="url(#panel)" stroke="#c1c59a">
+    <path d="m805 216 310 48-155 98-310-48 155-98Z" stroke-opacity=".24"/>
+    <path d="m805 150 310 48-155 98-310-48 155-98Z" stroke-opacity=".4"/>
+    <path d="m805 84 310 48-155 98-310-48 155-98Z" stroke-opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#b0ba8d" stroke-opacity=".2"><path d="m685 188 0 123m390-118v122M955 232v131" stroke-dasharray="3 6"/><path d="m735 167 83-53 242 37"/><path d="m737 234 75-46 160 24m-231 41 105-66m-42 97 105-66"/><path d="m740 300 90-50m-59 55 90-50m-59 55 90-50m-59 55 90-50m-59 55 90-50m-59 55 90-50"/></g>
+  <path d="m762 160 65-40 87 14-65 40-87-14Z" fill="#d1bf94" fill-opacity=".11" stroke="#d1bf94" stroke-opacity=".5"/>
+  <g fill="#d1bf94"><circle cx="685" cy="220" r="2.5"/><circle cx="1075" cy="250" r="2.5"/><circle cx="955" cy="285" r="2.5"/></g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="9" letter-spacing="1.2" fill="#9ea88d"><text x="1140" y="143">INTERFACE</text><text x="1140" y="209">API</text><text x="1140" y="275">DATA</text><text x="60" y="369">PUNE, INDIA</text><text x="827" y="378">REACT / NODE.JS / PYTHON / SQL</text></g>
+  <path d="M60 338h520" stroke="#677052" stroke-opacity=".4"/>
+  <path d="M26 42V26h16m1196 0h16v16M26 378v16h16m1196 0h16v-16" fill="none" stroke="#d1bf94" stroke-opacity=".32"/>
+</svg>
